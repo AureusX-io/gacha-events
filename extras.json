@@ -1,107 +1,344 @@
 [
-    {
-        "game":  "wuwa",
-        "name":  "Gangnam stage play and cafe (Seoul)",
-        "place":  "irl",
-        "start":  "2026-12-24 00:00",
-        "startZone":  9,
-        "end":  "2027-01-10 23:59",
-        "endZone":  9,
-        "url":  "https://www.invenglobal.com/articles/30468/wuthering-waves-debuts-a-stage-play-at-its-gangnam-pop-up"
-    },
-    {
-        "game":  "nte",
-        "name":  "Tokyo Tower collab",
-        "place":  "irl",
-        "start":  "2026-12-03 00:00",
-        "startZone":  9,
-        "end":  "2027-01-13 23:59",
-        "endZone":  9,
-        "url":  "https://collabo-cafe.com/en/events/category/neverness-to-everness/"
-    },
-    {
-        "game":  "nte",
-        "name":  "Circle Gift",
-        "signIn":  7,
-        "start":  "2026-12-23 11:00",
-        "startZone":  8,
-        "end":  "2027-02-03 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Anomaly Rumble",
-        "start":  "2026-12-23 11:00",
-        "startZone":  8,
-        "end":  "2027-02-03 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Shadows of the Past",
-        "start":  "2026-12-23 11:00",
-        "startZone":  8,
-        "end":  "2027-02-03 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Promise for Next Time",
-        "place":  "web",
-        "start":  "2026-12-23 11:00",
-        "startZone":  8,
-        "end":  "2027-01-13 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Market Opening Rehearsal",
-        "start":  "2026-12-23 11:00",
-        "startZone":  8,
-        "end":  "2027-01-13 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Zero\u0027s Companion",
-        "start":  "2026-12-31 05:00",
-        "startZone":  8,
-        "end":  "2027-02-03 05:59",
-        "endZone":  8,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "nte",
-        "name":  "Stamina Recharge",
-        "start":  "2026-12-28 05:00",
-        "startZone":  null,
-        "end":  "2027-01-11 04:59",
-        "endZone":  null,
-        "url":  "https://game8.co/games/Neverness-to-Everness/archives/653558"
-    },
-    {
-        "game":  "wuwa",
-        "name":  "Gifts of Wilderness",
-        "signIn":  7,
-        "start":  "2026-12-22 11:00",
-        "startZone":  8,
-        "end":  "2027-02-01 03:59",
-        "endZone":  null,
-        "url":  "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
-    },
-    {
-        "game":  "wuwa",
-        "name":  "Dream in the Shell",
-        "signIn":  0,
-        "start":  "2027-01-14 10:00",
-        "startZone":  null,
-        "end":  "2027-02-01 03:59",
-        "endZone":  null,
-        "url":  "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
-    }
+  {
+    "game": "wuwa",
+    "name": "Gangnam stage play and cafe (Seoul)",
+    "place": "irl",
+    "start": "2026-12-24 00:00",
+    "startZone": 9,
+    "end": "2027-01-10 23:59",
+    "endZone": 9,
+    "url": "https://www.invenglobal.com/articles/30468/wuthering-waves-debuts-a-stage-play-at-its-gangnam-pop-up"
+  },
+  {
+    "game": "nte",
+    "name": "Tokyo Tower collab",
+    "place": "irl",
+    "start": "2026-12-03 00:00",
+    "startZone": 9,
+    "end": "2027-01-13 23:59",
+    "endZone": 9,
+    "url": "https://collabo-cafe.com/en/events/category/neverness-to-everness/"
+  },
+  {
+    "game": "nte",
+    "name": "Circle Gift",
+    "signIn": 7,
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Anomaly Rumble",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Shadows of the Past",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Promise for Next Time",
+    "place": "web",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-01-13 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Market Opening Rehearsal",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-01-13 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Zero's Companion",
+    "start": "2026-12-31 05:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "nte",
+    "name": "Stamina Recharge",
+    "start": "2026-12-28 05:00",
+    "startZone": null,
+    "end": "2027-01-11 04:59",
+    "endZone": null,
+    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+    "game": "wuwa",
+    "name": "Gifts of Wilderness",
+    "signIn": 7,
+    "start": "2026-12-22 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 03:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "wuwa",
+    "name": "Dream in the Shell",
+    "signIn": 0,
+    "start": "2027-01-14 10:00",
+    "startZone": null,
+    "end": "2027-02-01 03:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "genshin",
+    "name": "Version 7.3 Discord Quest",
+    "place": "web",
+    "start": "2026-12-16 12:00",
+    "startZone": 8,
+    "end": "2026-12-30 23:59",
+    "endZone": 8,
+    "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
+  },
+  {
+    "game": "genshin",
+    "name": "V7.3 Genshin Impact Drops",
+    "place": "web",
+    "start": "2026-12-16 12:00",
+    "startZone": 9,
+    "end": "2027-01-05 12:59",
+    "endZone": 9,
+    "url": "https://wikiwiki.jp/genshinwiki/Twitch%20Drops"
+  },
+  {
+    "game": "genshin",
+    "name": "Fantasia from a Snowy Land (Yokohama & Sapporo)",
+    "place": "irl",
+    "start": "2026-12-16 00:00",
+    "startZone": 9,
+    "end": "2027-01-16 23:59",
+    "endZone": 9,
+    "url": "https://www.hoyolab.com/article/47789680"
+  },
+  {
+    "game": "hsr",
+    "name": "\"En-nah\" Arcadia Symphony!",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 03:59",
+    "endZone": 8,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "hsr",
+    "name": "Containment Starts With a Roll",
+    "start": "2027-01-13 12:00",
+    "startZone": null,
+    "end": "2027-02-01 03:59",
+    "endZone": 8,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "hsr",
+    "name": "Ready to Move Out",
+    "start": "2027-01-20 20:30",
+    "startZone": 8,
+    "end": "2027-02-01 03:59",
+    "endZone": 8,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "hsr",
+    "name": "Holiday Blessing Relay",
+    "place": "web",
+    "start": "2026-12-24 12:00",
+    "startZone": 8,
+    "end": "2027-01-03 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47927320"
+  },
+  {
+    "game": "hsr",
+    "name": "V4.8 Honkai: Star Rail Twitch Drops",
+    "place": "web",
+    "start": "2026-12-23 00:35",
+    "startZone": -8,
+    "end": "2027-01-20 00:34",
+    "endZone": -8,
+    "url": "https://arenaden.com/countdowns/"
+  },
+  {
+    "game": "zzz",
+    "name": "Enigma of the Labyrinth: Auction Tycoon",
+    "start": "2026-12-02 11:00",
+    "startZone": 8,
+    "end": "2027-01-13 05:59",
+    "endZone": 8,
+    "url": "https://zenless.hoyoverse.com/en-us/news/167559"
+  },
+  {
+    "game": "zzz",
+    "name": "Zenless Zone Zero × Honkai: Star Rail Crossover Discussion",
+    "place": "web",
+    "start": "2026-12-02 00:00",
+    "startZone": 8,
+    "end": "2027-01-04 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47628511"
+  },
+  {
+    "game": "zzz",
+    "name": "GiGO campaign (Japan)",
+    "place": "irl",
+    "start": "2026-12-05 00:00",
+    "startZone": 9,
+    "end": "2027-01-31 23:59",
+    "endZone": 9,
+    "url": "https://www.gigo.co.jp/campaigns/2026-12-zenless-cp"
+  },
+  {
+    "game": "zzz",
+    "name": "animate Gratte collab (Taipei & Hong Kong)",
+    "place": "irl",
+    "start": "2026-12-09 00:00",
+    "startZone": 8,
+    "end": "2027-01-03 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47678981"
+  },
+  {
+    "game": "wuwa",
+    "name": "Square Up: Game of Fate",
+    "start": "2026-12-22 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 11:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "wuwa",
+    "name": "New Federation: An Invitation",
+    "start": "2026-12-22 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 11:59",
+    "endZone": null,
+    "url": "https://wutheringwavesguides.com/events.html"
+  },
+  {
+    "game": "wuwa",
+    "name": "Sweetdream Tuning",
+    "start": "2026-12-22 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 11:59",
+    "endZone": null,
+    "url": "https://tooltip.gg/wuthering-waves/events/"
+  },
+  {
+    "game": "wuwa",
+    "name": "Traces of the Past",
+    "start": "2026-12-31 04:00",
+    "startZone": null,
+    "end": "2027-01-14 03:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "wuwa",
+    "name": "Bountiful Crescendo",
+    "start": "2027-01-07 04:00",
+    "startZone": null,
+    "end": "2027-01-14 03:59",
+    "endZone": null,
+    "url": "https://wutheringwavesguides.com/events.html"
+  },
+  {
+    "game": "wuwa",
+    "name": "Sync Simulation",
+    "start": "2027-01-14 10:00",
+    "startZone": null,
+    "end": "2027-02-01 03:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "wuwa",
+    "name": "Beyond the Waves: Sierra Buffalo",
+    "start": "2027-01-21 04:00",
+    "startZone": null,
+    "end": "2027-02-01 03:59",
+    "endZone": null,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+    "game": "wuwa",
+    "name": "Chord Cleansing",
+    "start": "2027-01-25 04:00",
+    "startZone": null,
+    "end": "2027-02-01 03:59",
+    "endZone": null,
+    "url": "https://wutheringwavesguides.com/events.html"
+  },
+  {
+    "game": "wuwa",
+    "name": "Back to Solaris",
+    "place": "web",
+    "start": "2026-12-22 11:00",
+    "startZone": 8,
+    "end": "2027-02-01 23:59",
+    "endZone": 8,
+    "url": "https://tooltip.gg/gacha-games/wuthering-waves/back-to-solaris/"
+  },
+  {
+    "game": "wuwa",
+    "name": "V4.0 Wuthering Waves Twitch Drops",
+    "place": "web",
+    "start": "2026-12-21 19:00",
+    "startZone": -8,
+    "end": "2027-01-21 18:59",
+    "endZone": -8,
+    "url": "https://www.animonlifeofficial.com/animon-hub/wuthering-waves-4-0-preview-broadcast-recap-banners-events"
+  },
+  {
+    "game": "nte",
+    "name": "Circle Bounty",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-02 23:59",
+    "endZone": 8,
+    "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
+  },
+  {
+    "game": "nte",
+    "name": "Twitch Drops",
+    "place": "web",
+    "start": "2026-12-23 10:00",
+    "startZone": 8,
+    "end": "2027-01-05 23:59",
+    "endZone": 8,
+    "url": "https://www.teapawt.net/NTE_GL"
+  },
+  {
+    "game": "nte",
+    "name": "animate Gratte collab (Korea)",
+    "place": "irl",
+    "start": "2026-12-24 00:00",
+    "startZone": 9,
+    "end": "2027-01-17 23:59",
+    "endZone": 9,
+    "url": "https://teapawt.net/animatecafe_js"
+  }
 ]

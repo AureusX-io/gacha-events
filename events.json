@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798259532904,
+ "updated": 1798261141629,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -45,6 +45,28 @@
    "endZone": 8,
    "place": "web",
    "url": "https://genshin-impact.fandom.com/wiki/Winter_Nears_Its_End"
+  },
+  {
+   "id": "extra/genshin/Version 7.3 Discord Quest",
+   "game": "genshin",
+   "name": "Version 7.3 Discord Quest",
+   "place": "web",
+   "start": "2026-12-16 12:00",
+   "startZone": 8,
+   "end": "2026-12-30 23:59",
+   "endZone": 8,
+   "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
+  },
+  {
+   "id": "extra/genshin/V7.3 Genshin Impact Drops",
+   "game": "genshin",
+   "name": "V7.3 Genshin Impact Drops",
+   "place": "web",
+   "start": "2026-12-16 12:00",
+   "startZone": 9,
+   "end": "2027-01-05 12:59",
+   "endZone": 9,
+   "url": "https://wikiwiki.jp/genshinwiki/Twitch%20Drops"
   },
   {
    "id": "genshin/Darkest Night Turns to Dawn/2026-12-16",
@@ -115,6 +137,17 @@
    "end": "2027-01-16 14:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/The_World_She_Loves_(Event)"
+  },
+  {
+   "id": "extra/genshin/Fantasia from a Snowy Land (Yokohama & Sapporo)",
+   "game": "genshin",
+   "name": "Fantasia from a Snowy Land (Yokohama & Sapporo)",
+   "place": "irl",
+   "start": "2026-12-16 00:00",
+   "startZone": 9,
+   "end": "2027-01-16 23:59",
+   "endZone": 9,
+   "url": "https://www.hoyolab.com/article/47789680"
   },
   {
    "id": "genshin/Strategic Planning: Insightful Inquiry",
@@ -247,6 +280,17 @@
    "url": "https://honkai-star-rail.fandom.com/wiki/Starlight_Exchange/2026-12-01"
   },
   {
+   "id": "extra/hsr/Holiday Blessing Relay",
+   "game": "hsr",
+   "name": "Holiday Blessing Relay",
+   "place": "web",
+   "start": "2026-12-24 12:00",
+   "startZone": 8,
+   "end": "2027-01-03 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47927320"
+  },
+  {
    "id": "hsr/Aptitude Showcase/2026-12-23",
    "game": "hsr",
    "name": "Aptitude Showcase",
@@ -287,6 +331,17 @@
    "url": "https://honkai-star-rail.fandom.com/wiki/Planar_Fissure/2027-01-04"
   },
   {
+   "id": "extra/hsr/V4.8 Honkai: Star Rail Twitch Drops",
+   "game": "hsr",
+   "name": "V4.8 Honkai: Star Rail Twitch Drops",
+   "place": "web",
+   "start": "2026-12-23 00:35",
+   "startZone": -8,
+   "end": "2027-01-20 00:34",
+   "endZone": -8,
+   "url": "https://arenaden.com/countdowns/"
+  },
+  {
    "id": "hsr/Gift of Odyssey/2026-12-23",
    "game": "hsr",
    "name": "Gift of Odyssey",
@@ -296,6 +351,36 @@
    "endZone": 8,
    "signIn": 7,
    "url": "https://honkai-star-rail.fandom.com/wiki/Gift_of_Odyssey/2026-12-23"
+  },
+  {
+   "id": "extra/hsr/\"En-nah\" Arcadia Symphony!",
+   "game": "hsr",
+   "name": "\"En-nah\" Arcadia Symphony!",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+   "id": "extra/hsr/Containment Starts With a Roll",
+   "game": "hsr",
+   "name": "Containment Starts With a Roll",
+   "start": "2027-01-13 12:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+   "id": "extra/hsr/Ready to Move Out",
+   "game": "hsr",
+   "name": "Ready to Move Out",
+   "start": "2027-01-20 20:30",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
   },
   {
    "id": "hsr/Brilliant Fixation/2026-12-23 2",
@@ -376,6 +461,17 @@
    "end": "2027-03-17 06:00",
    "endZone": 8,
    "url": "https://honkai-star-rail.fandom.com/wiki/Intersecting_Melodies"
+  },
+  {
+   "id": "extra/nte/Twitch Drops",
+   "game": "nte",
+   "name": "Twitch Drops",
+   "place": "web",
+   "start": "2026-12-23 10:00",
+   "startZone": 8,
+   "end": "2027-01-05 23:59",
+   "endZone": 8,
+   "url": "https://www.teapawt.net/NTE_GL"
   },
   {
    "id": "extra/nte/Stamina Recharge",
@@ -460,6 +556,27 @@
    "url": "https://collabo-cafe.com/en/events/category/neverness-to-everness/"
   },
   {
+   "id": "extra/nte/animate Gratte collab (Korea)",
+   "game": "nte",
+   "name": "animate Gratte collab (Korea)",
+   "place": "irl",
+   "start": "2026-12-24 00:00",
+   "startZone": 9,
+   "end": "2027-01-17 23:59",
+   "endZone": 9,
+   "url": "https://teapawt.net/animatecafe_js"
+  },
+  {
+   "id": "extra/nte/Circle Bounty",
+   "game": "nte",
+   "name": "Circle Bounty",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-02 23:59",
+   "endZone": 8,
+   "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
+  },
+  {
    "id": "extra/nte/Anomaly Rumble",
    "game": "nte",
    "name": "Anomaly Rumble",
@@ -522,6 +639,26 @@
    "url": "https://www.invenglobal.com/articles/30468/wuthering-waves-debuts-a-stage-play-at-its-gangnam-pop-up"
   },
   {
+   "id": "extra/wuwa/Bountiful Crescendo",
+   "game": "wuwa",
+   "name": "Bountiful Crescendo",
+   "start": "2027-01-07 04:00",
+   "startZone": null,
+   "end": "2027-01-14 03:59",
+   "endZone": null,
+   "url": "https://wutheringwavesguides.com/events.html"
+  },
+  {
+   "id": "extra/wuwa/Traces of the Past",
+   "game": "wuwa",
+   "name": "Traces of the Past",
+   "start": "2026-12-31 04:00",
+   "startZone": null,
+   "end": "2027-01-14 03:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
    "id": "wuwa/Absolute Pulsation: Everbright Polestar/2026-12-22",
    "game": "wuwa",
    "name": "Absolute Pulsation: Everbright Polestar",
@@ -582,6 +719,17 @@
    "url": "https://wutheringwaves.wiki.gg/wiki/Take_Flight_in_Spring/2026-12-22"
   },
   {
+   "id": "extra/wuwa/V4.0 Wuthering Waves Twitch Drops",
+   "game": "wuwa",
+   "name": "V4.0 Wuthering Waves Twitch Drops",
+   "place": "web",
+   "start": "2026-12-21 19:00",
+   "startZone": -8,
+   "end": "2027-01-21 18:59",
+   "endZone": -8,
+   "url": "https://www.animonlifeofficial.com/animon-hub/wuthering-waves-4-0-preview-broadcast-recap-banners-events"
+  },
+  {
    "id": "wuwa/New Federation Encounters",
    "game": "wuwa",
    "name": "New Federation Encounters",
@@ -590,6 +738,26 @@
    "place": "web",
    "signIn": 7,
    "url": "https://wutheringwaves.wiki.gg/wiki/New_Federation_Encounters"
+  },
+  {
+   "id": "extra/wuwa/Beyond the Waves: Sierra Buffalo",
+   "game": "wuwa",
+   "name": "Beyond the Waves: Sierra Buffalo",
+   "start": "2027-01-21 04:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+   "id": "extra/wuwa/Chord Cleansing",
+   "game": "wuwa",
+   "name": "Chord Cleansing",
+   "start": "2027-01-25 04:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://wutheringwavesguides.com/events.html"
   },
   {
    "id": "extra/wuwa/Dream in the Shell",
@@ -614,6 +782,16 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
   },
   {
+   "id": "extra/wuwa/Sync Simulation",
+   "game": "wuwa",
+   "name": "Sync Simulation",
+   "start": "2027-01-14 10:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
    "id": "wuwa/Behold, New Federation's Tomorrow!",
    "game": "wuwa",
    "name": "Behold, New Federation's Tomorrow!",
@@ -622,6 +800,36 @@
    "end": "2027-02-01 03:59",
    "endZone": null,
    "url": "https://wutheringwaves.wiki.gg/wiki/Behold,_New_Federation's_Tomorrow!"
+  },
+  {
+   "id": "extra/wuwa/New Federation: An Invitation",
+   "game": "wuwa",
+   "name": "New Federation: An Invitation",
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 11:59",
+   "endZone": null,
+   "url": "https://wutheringwavesguides.com/events.html"
+  },
+  {
+   "id": "extra/wuwa/Square Up: Game of Fate",
+   "game": "wuwa",
+   "name": "Square Up: Game of Fate",
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 11:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+   "id": "extra/wuwa/Sweetdream Tuning",
+   "game": "wuwa",
+   "name": "Sweetdream Tuning",
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 11:59",
+   "endZone": null,
+   "url": "https://tooltip.gg/wuthering-waves/events/"
   },
   {
    "id": "wuwa/Absolute Pulsation: Forged Dwarf Star/2027-01-14",
@@ -724,6 +932,17 @@
    "url": "https://wutheringwaves.wiki.gg/wiki/Wind_of_Transcendence/2027-01-14"
   },
   {
+   "id": "extra/wuwa/Back to Solaris",
+   "game": "wuwa",
+   "name": "Back to Solaris",
+   "place": "web",
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 23:59",
+   "endZone": 8,
+   "url": "https://tooltip.gg/gacha-games/wuthering-waves/back-to-solaris/"
+  },
+  {
    "id": "zzz/Deadly Assault/2026-12-18",
    "game": "zzz",
    "name": "Deadly Assault",
@@ -732,6 +951,17 @@
    "end": "2027-01-01 03:59",
    "endZone": null,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-18"
+  },
+  {
+   "id": "extra/zzz/animate Gratte collab (Taipei & Hong Kong)",
+   "game": "zzz",
+   "name": "animate Gratte collab (Taipei & Hong Kong)",
+   "place": "irl",
+   "start": "2026-12-09 00:00",
+   "startZone": 8,
+   "end": "2027-01-03 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47678981"
   },
   {
    "id": "zzz/Speak Your Mind Tea Party!",
@@ -752,6 +982,17 @@
    "end": "2027-01-04 03:59",
    "endZone": null,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Unbelievable_Heart!"
+  },
+  {
+   "id": "extra/zzz/Zenless Zone Zero × Honkai: Star Rail Crossover Discussion",
+   "game": "zzz",
+   "name": "Zenless Zone Zero × Honkai: Star Rail Crossover Discussion",
+   "place": "web",
+   "start": "2026-12-02 00:00",
+   "startZone": 8,
+   "end": "2027-01-04 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47628511"
   },
   {
    "id": "zzz/Shiyu Defense/Critical Node/2026-12-25",
@@ -938,6 +1179,16 @@
    "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02"
   },
   {
+   "id": "extra/zzz/Enigma of the Labyrinth: Auction Tycoon",
+   "game": "zzz",
+   "name": "Enigma of the Labyrinth: Auction Tycoon",
+   "start": "2026-12-02 11:00",
+   "startZone": 8,
+   "end": "2027-01-13 05:59",
+   "endZone": 8,
+   "url": "https://zenless.hoyoverse.com/en-us/news/167559"
+  },
+  {
    "id": "zzz/Filmgoer Thank-You Gift/2026-12-02",
    "game": "zzz",
    "name": "Filmgoer Thank-You Gift",
@@ -1008,6 +1259,17 @@
    "end": "2027-01-21 14:59",
    "endZone": null,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Requiem_Araneae/2027-01-01"
+  },
+  {
+   "id": "extra/zzz/GiGO campaign (Japan)",
+   "game": "zzz",
+   "name": "GiGO campaign (Japan)",
+   "place": "irl",
+   "start": "2026-12-05 00:00",
+   "startZone": 9,
+   "end": "2027-01-31 23:59",
+   "endZone": 9,
+   "url": "https://www.gigo.co.jp/campaigns/2026-12-zenless-cp"
   },
   {
    "id": "zzz/Special Visitor/2026-12-02",
