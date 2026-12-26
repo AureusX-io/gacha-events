@@ -1,0 +1,54 @@
+# Takes in the weekly check's pull request by itself when it only adds well-formed events to
+# extras.json (see accept.mjs). Otherwise it stays open, with a comment saying why.
+name: Accept weekly additions
+
+# "target": this workflow and accept.mjs always come from main, never from the proposal.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: update-events
+
+jobs:
+  accept:
+    # Anyone may open a pull request from a copy of a public repository. Only branches made
+    # inside this one, which needs write access, are considered.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      HEAD: ${{ github.event.pull_request.head.sha }}
+      PR: ${{ github.event.pull_request.number }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check the proposal
+        run: |
+          git fetch -q origin "$HEAD"
+          changed=$(git diff --name-only "HEAD...$HEAD")
+          if [ "$changed" != "extras.json" ]; then
+            echo "Only extras.json may change. This changes: $changed" > why.txt
+            exit 1
+          fi
+          git show "$HEAD:extras.json" > proposed.json
+          node accept.mjs extras.json proposed.json 2> why.txt
+      - name: Publish
+        run: |
+          node build.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extras.json events.json
+          git commit -q -m "Add events from pull request #$PR" || echo "nothing new"
+          git push
+          gh pr close "$PR" --comment "Checked and added to the list."
+      - name: Say why not
+        if: failure()
+        run: |
+          why=$(cat why.txt 2>/dev/null || true)
+          gh pr comment "$PR" --body "Not added by itself, please look: ${why:-see the workflow run}"
