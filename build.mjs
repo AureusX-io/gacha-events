@@ -87,12 +87,20 @@ function zone(value) {
   return m ? Number(m[1]) : undefined
 }
 
+/** A name with the punctuation and case taken out, to tell whether two are the same. */
+const plain = (name) => name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '')
+
+/** A line such as: "Some Other Name" check-in event will be available. Log in for 7 days. */
+const aboutAnother = (line, name) => [...line.matchAll(/"([^"]+)"\s+(?:(?:check|log|sign)[ -]?in\s+)?event\b/gi)].some((m) => plain(m[1]) !== plain(name))
+
 /**
  * Whether a page is about a sign-in event, and for how many days: undefined when it is not one,
  * 0 when it is but the page does not say how many.
  */
-function signInDays(text) {
-  const stated = /(?:log(?:ging)?[ -]?in|check[ -]?in|sign[ -]?in)[^.\n]{0,40}?\b(?:total of (\d+|seven)|for (\d+|seven)) days/i.exec(text)
+function signInDays(text, name) {
+  // A page can also describe a different event's sign-in, which says nothing about this one.
+  const own = text.split('\n').filter((line) => !aboutAnother(line, name)).join('\n')
+  const stated = /(?:log(?:ging)?[ -]?in|check[ -]?in|sign[ -]?in)[^.\n]{0,40}?\b(?:total of (\d+|seven)|for (\d+|seven)) days/i.exec(own)
   const marked = /\|\s*(?:type2|group2?)\s*=\s*(?:log-?in|check-?in)\b/i.test(text) || /\bis an? (?:\[\[)?(?:log-?in|check-?in|sign-?in)(?: event)?(?:\]\])? (?:\[\[)?event/i.test(text)
   if (!stated && !marked) return
   const word = stated?.[1] ?? stated?.[2]
@@ -127,7 +135,7 @@ function toEvent(wiki, title, text, now) {
     end,
     endZone,
     ...(place && { place }),
-    ...(signInDays(text) !== undefined && { signIn: signInDays(text) }),
+    ...(signInDays(text, name) !== undefined && { signIn: signInDays(text, name) }),
     url: `https://${wiki.host}/wiki/${encodeURI(title.replaceAll(' ', '_')).replaceAll('?', '%3F').replaceAll('#', '%23')}`,
   }
 }
