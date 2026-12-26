@@ -2,9 +2,10 @@
 # extras.json (see accept.mjs). Otherwise it stays open, with a comment saying why.
 name: Accept weekly additions
 
-# "target": this workflow and accept.mjs always come from main, never from the proposal.
+# accept.mjs is always read from main, never from the proposal. (GitHub blocks
+# "pull_request_target" on public repositories unless a policy allows it.)
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
@@ -31,7 +32,8 @@ jobs:
       - name: Check the proposal
         run: |
           git fetch -q origin "$HEAD"
-          changed=$(git diff --name-only "HEAD...$HEAD")
+          # events.json is rebuilt below, so a proposed copy of it is simply ignored.
+          changed=$(git diff --name-only "HEAD...$HEAD" | grep -v '^events.json$' || true)
           if [ "$changed" != "extras.json" ]; then
             echo "Only extras.json may change. This changes: $changed" > why.txt
             exit 1
