@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798257780082,
+ "updated": 1798259532904,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -294,6 +294,7 @@
    "startZone": 8,
    "end": "2027-01-31 03:59",
    "endZone": 8,
+   "signIn": 7,
    "url": "https://honkai-star-rail.fandom.com/wiki/Gift_of_Odyssey/2026-12-23"
   },
   {
@@ -377,13 +378,44 @@
    "url": "https://honkai-star-rail.fandom.com/wiki/Intersecting_Melodies"
   },
   {
+   "id": "extra/nte/Stamina Recharge",
+   "game": "nte",
+   "name": "Stamina Recharge",
+   "start": "2026-12-28 05:00",
+   "startZone": null,
+   "end": "2027-01-11 04:59",
+   "endZone": null,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Market Opening Rehearsal",
+   "game": "nte",
+   "name": "Market Opening Rehearsal",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-01-13 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Promise for Next Time",
+   "game": "nte",
+   "name": "Promise for Next Time",
+   "place": "web",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-01-13 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
    "id": "nte/Dreamgate Special/2026-12-23",
    "game": "nte",
    "name": "Dreamgate Special",
    "start": "2026-12-23 11:00",
    "startZone": 8,
    "end": "2027-01-13 05:59",
-   "endZone": null,
+   "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Dreamgate_Special/2026-12-23"
   },
   {
@@ -393,7 +425,7 @@
    "start": "2026-12-23 11:00",
    "startZone": 8,
    "end": "2027-01-13 05:59",
-   "endZone": null,
+   "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Endgame_Special/2026-12-23"
   },
   {
@@ -403,7 +435,7 @@
    "start": "2026-12-23 11:00",
    "startZone": 8,
    "end": "2027-01-13 05:59",
-   "endZone": null,
+   "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/The_Lifeline/2026-12-23"
   },
   {
@@ -413,7 +445,7 @@
    "start": "2026-12-23 11:00",
    "startZone": 8,
    "end": "2027-01-13 05:59",
-   "endZone": null,
+   "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Theory_of_Fluidity/2026-12-23"
   },
   {
@@ -428,13 +460,54 @@
    "url": "https://collabo-cafe.com/en/events/category/neverness-to-everness/"
   },
   {
+   "id": "extra/nte/Anomaly Rumble",
+   "game": "nte",
+   "name": "Anomaly Rumble",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Circle Gift",
+   "game": "nte",
+   "name": "Circle Gift",
+   "signIn": 7,
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Shadows of the Past",
+   "game": "nte",
+   "name": "Shadows of the Past",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Zero's Companion",
+   "game": "nte",
+   "name": "Zero's Companion",
+   "start": "2026-12-31 05:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
    "id": "nte/Camp & Roam Mystery Box",
    "game": "nte",
    "name": "Camp & Roam Mystery Box",
    "start": "2026-12-23 11:00",
-   "startZone": null,
+   "startZone": 8,
    "end": "2027-02-03 05:59",
-   "endZone": null,
+   "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Camp_&_Roam_Mystery_Box"
   },
   {
@@ -515,7 +588,30 @@
    "end": "2027-01-22 19:00",
    "endZone": 8,
    "place": "web",
+   "signIn": 7,
    "url": "https://wutheringwaves.wiki.gg/wiki/New_Federation_Encounters"
+  },
+  {
+   "id": "extra/wuwa/Dream in the Shell",
+   "game": "wuwa",
+   "name": "Dream in the Shell",
+   "signIn": 0,
+   "start": "2027-01-14 10:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
+  },
+  {
+   "id": "extra/wuwa/Gifts of Wilderness",
+   "game": "wuwa",
+   "name": "Gifts of Wilderness",
+   "signIn": 7,
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
   },
   {
    "id": "wuwa/Behold, New Federation's Tomorrow!",
@@ -685,6 +781,7 @@
    "startZone": null,
    "end": "2027-01-12 03:59",
    "endZone": null,
+   "signIn": 7,
    "url": "https://zenless-zone-zero.fandom.com/wiki/%22En-Nah%22_Into_Your_Lap/2026-12-23"
   },
   {
@@ -695,6 +792,7 @@
    "startZone": 8,
    "end": "2027-01-12 03:59",
    "endZone": null,
+   "signIn": 7,
    "url": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program/2026-12-02"
   },
   {
@@ -745,6 +843,7 @@
    "startZone": null,
    "end": "2027-01-12 03:59",
    "endZone": null,
+   "signIn": 7,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous"
   },
   {
@@ -755,6 +854,7 @@
    "startZone": null,
    "end": "2027-01-12 03:59",
    "endZone": null,
+   "signIn": 7,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01"
   },
   {
@@ -876,6 +976,7 @@
    "end": "2027-01-13 05:59",
    "endZone": null,
    "place": "web",
+   "signIn": 7,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Return_to_Ridu:_Dreams_Reborn"
   },
   {
