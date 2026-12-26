@@ -17,7 +17,9 @@ const WIKIS = [
   { game: 'hsr', name: 'Honkai: Star Rail Wiki (Fandom)', host: 'honkai-star-rail.fandom.com', path: '' },
   { game: 'zzz', name: 'Zenless Zone Zero Wiki (Fandom)', host: 'zenless-zone-zero.fandom.com', path: '' },
   { game: 'wuwa', name: 'Wuthering Waves Wiki (wiki.gg)', host: 'wutheringwaves.wiki.gg', path: '' },
-  { game: 'nte', name: 'Neverness to Everness Wiki (Fandom)', host: 'neverness-to-everness.fandom.com', path: '' },
+  // NTE announces event times in UTC+8 for every server, and its wiki often leaves the zone out.
+  // The other games' bare times are server time. (NTE's few server-time events go in extras.json.)
+  { game: 'nte', name: 'Neverness to Everness Wiki (Fandom)', host: 'neverness-to-everness.fandom.com', path: '', bareZone: 8 },
 ]
 
 const DAY = 86_400_000
@@ -85,15 +87,30 @@ function zone(value) {
   return m ? Number(m[1]) : undefined
 }
 
+/**
+ * Whether a page is about a sign-in event, and for how many days: undefined when it is not one,
+ * 0 when it is but the page does not say how many.
+ */
+function signInDays(text) {
+  const stated = /(?:log(?:ging)?[ -]?in|check[ -]?in|sign[ -]?in)[^.\n]{0,40}?\b(?:total of (\d+|seven)|for (\d+|seven)) days/i.exec(text)
+  const marked = /\|\s*(?:type2|group2?)\s*=\s*(?:log-?in|check-?in)\b/i.test(text) || /\bis an? (?:\[\[)?(?:log-?in|check-?in|sign-?in)(?: event)?(?:\]\])? (?:\[\[)?event/i.test(text)
+  if (!stated && !marked) return
+  const word = stated?.[1] ?? stated?.[2]
+  // Without a sentence that says so, the last day in the page's reward table.
+  const rows = [...text.matchAll(/(?:caption:Day |\n\|\s*)(\d{1,2})(?=\}|\s*\|\|)/g)].map((m) => Number(m[1]))
+  return word ? (word.toLowerCase() === 'seven' ? 7 : Number(word)) : marked && rows.length ? Math.max(...rows) : 0
+}
+
 /** A moment close enough for filtering. Server time is counted as UTC+1. */
 const near = (at, z) => Date.parse(`${at.replace(' ', 'T')}:00Z`) - (z ?? 1) * 3_600_000
 
 function toEvent(wiki, title, text, now) {
   const end = wall(field(text, 'time_end'))
-  const endZone = zone(field(text, 'time_end_offset'))
-  if (!end || endZone === undefined) return
   const start = wall(field(text, 'time_start'))
-  const startZone = zone(field(text, 'time_start_offset'))
+  const bare = (z) => (z === null ? (wiki.bareZone ?? null) : z)
+  const startZone = bare(zone(field(text, 'time_start_offset')))
+  const endZone = bare(zone(field(text, 'time_end_offset')))
+  if (!end || endZone === undefined) return
   const ends = near(end, endZone)
   const starts = start && startZone !== undefined ? near(start, startZone) : undefined
   if (ends < now - DAY || (starts !== undefined && (starts > now + AHEAD || ends - starts > LONGEST || ends <= starts))) return
@@ -110,6 +127,7 @@ function toEvent(wiki, title, text, now) {
     end,
     endZone,
     ...(place && { place }),
+    ...(signInDays(text) !== undefined && { signIn: signInDays(text) }),
     url: `https://${wiki.host}/wiki/${encodeURI(title.replaceAll(' ', '_')).replaceAll('?', '%3F').replaceAll('#', '%23')}`,
   }
 }
@@ -148,14 +166,16 @@ async function main() {
 
   const extras = await readJson(here('extras.json'), null)
   if (!extras) throw new Error('extras.json could not be read')
+  // Last, so that a hand-kept entry wins over the wiki's page for the same thing.
   events.push(...extras.filter((e) => near(e.end, e.endZone) > now - DAY).map((e) => ({ id: `extra/${e.game}/${e.name}`, ...e })))
 
   if (failed === WIKIS.length) throw new Error('no wiki could be read, nothing written')
 
-  events.sort((a, b) => a.game.localeCompare(b.game) || a.end.localeCompare(b.end) || a.id.localeCompare(b.id))
-  // Two pages for one thing (a banner and its twin) would show as two identical bars.
-  const same = new Map(events.map((e) => [`${e.game}|${e.name}|${e.start}|${e.end}`, e]))
+  // Two pages for one thing (a banner and its twin, or a wiki page for a hand-kept entry) would
+  // show as two identical bars. "Circle Gift" and "Circle Gifts" ending the same day are one.
+  const same = new Map(events.map((e) => [`${e.game}|${e.name.toLowerCase().replace(/s$/, '')}|${e.end.slice(0, 10)}`, e]))
   events.splice(0, events.length, ...same.values())
+  events.sort((a, b) => a.game.localeCompare(b.game) || a.end.localeCompare(b.end) || a.id.localeCompare(b.id))
   // An unchanged list is not rewritten, so the repository only gets a commit when something is new.
   if (JSON.stringify(before.events) === JSON.stringify(events)) return console.log('no change')
   const sources = WIKIS.map((w) => ({ name: w.name, url: `https://${w.host}` }))
