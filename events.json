@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798295098992,
+ "updated": 1798367593471,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -107,6 +107,16 @@
    "end": "2027-01-05 17:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/Test_Run_-_Character_Trial_Event/2026-12-16"
+  },
+  {
+   "id": "genshin/Winter Funfair Frolic",
+   "game": "genshin",
+   "name": "Winter Funfair Frolic",
+   "start": "2026-12-28 12:00",
+   "startZone": null,
+   "end": "2027-01-15 03:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/Winter_Funfair_Frolic"
   },
   {
    "id": "genshin/Spiral Abyss/Blessing of the Abyssal Moon/2026-12-16",
