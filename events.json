@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798367593471,
+ "updated": 1798543363780,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -25,16 +25,6 @@
   }
  ],
  "events": [
-  {
-   "id": "genshin/A Study in Divergence",
-   "game": "genshin",
-   "name": "A Study in Divergence",
-   "start": "2026-12-18 10:00",
-   "startZone": null,
-   "end": "2026-12-28 03:59",
-   "endZone": null,
-   "url": "https://genshin-impact.fandom.com/wiki/A_Study_in_Divergence"
-  },
   {
    "id": "genshin/Winter Nears Its End",
    "game": "genshin",
@@ -268,16 +258,6 @@
    "end": "2027-02-16 03:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/Spiral_Abyss/Blessing_of_the_Abyssal_Moon/2027-01-16"
-  },
-  {
-   "id": "hsr/Divergent Universe/Cyclical Extrapolation/2026-12-21",
-   "game": "hsr",
-   "name": "Divergent Universe - Cyclical Extrapolation",
-   "start": "2026-12-21 04:00",
-   "startZone": null,
-   "end": "2026-12-28 03:59",
-   "endZone": null,
-   "url": "https://honkai-star-rail.fandom.com/wiki/Divergent_Universe/Cyclical_Extrapolation/2026-12-21"
   },
   {
    "id": "hsr/Starlight Exchange/2026-12-01",
