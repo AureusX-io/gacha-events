@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798543363780,
+ "updated": 1798581152014,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -792,6 +792,36 @@
    "url": "https://wutheringwaves.wiki.gg/wiki/Behold,_New_Federation's_Tomorrow!"
   },
   {
+   "id": "wuwa/Beyond the Waves/2027-01-21",
+   "game": "wuwa",
+   "name": "Beyond the Waves",
+   "start": "2027-01-21 04:00",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://wutheringwaves.wiki.gg/wiki/Beyond_the_Waves/2027-01-21"
+  },
+  {
+   "id": "wuwa/Pioneer Podcast/2026-12-22",
+   "game": "wuwa",
+   "name": "Pioneer Podcast",
+   "start": "2026-12-22 11:00",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://wutheringwaves.wiki.gg/wiki/Pioneer_Podcast/2026-12-22"
+  },
+  {
+   "id": "wuwa/Sync Simulation Combat Event",
+   "game": "wuwa",
+   "name": "Sync Simulation Combat Event",
+   "start": "2027-01-14 10:00",
+   "startZone": 8,
+   "end": "2027-02-01 03:59",
+   "endZone": 8,
+   "url": "https://wutheringwaves.wiki.gg/wiki/Sync_Simulation_Combat_Event"
+  },
+  {
    "id": "extra/wuwa/New Federation: An Invitation",
    "game": "wuwa",
    "name": "New Federation: An Invitation",
@@ -920,6 +950,16 @@
    "end": "2027-02-01 11:59",
    "endZone": null,
    "url": "https://wutheringwaves.wiki.gg/wiki/Wind_of_Transcendence/2027-01-14"
+  },
+  {
+   "id": "wuwa/Endstate Matrix/2026-12-26",
+   "game": "wuwa",
+   "name": "Endstate Matrix",
+   "start": "2026-12-26 10:00",
+   "startZone": 8,
+   "end": "2027-02-01 13:59",
+   "endZone": 8,
+   "url": "https://wutheringwaves.wiki.gg/wiki/Endstate_Matrix/2026-12-26"
   },
   {
    "id": "extra/wuwa/Back to Solaris",
