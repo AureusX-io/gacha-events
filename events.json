@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798581152014,
+ "updated": 1798666170357,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -25,17 +25,6 @@
   }
  ],
  "events": [
-  {
-   "id": "genshin/Winter Nears Its End",
-   "game": "genshin",
-   "name": "Winter Nears Its End",
-   "start": "2026-12-16 10:00",
-   "startZone": 8,
-   "end": "2026-12-29 23:59",
-   "endZone": 8,
-   "place": "web",
-   "url": "https://genshin-impact.fandom.com/wiki/Winter_Nears_Its_End"
-  },
   {
    "id": "extra/genshin/Version 7.3 Discord Quest",
    "game": "genshin",
@@ -168,6 +157,36 @@
    "end": "2027-01-18 03:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name"
+  },
+  {
+   "id": "genshin/The Wind's Refrain, the Flower's Name/Power Rovers",
+   "game": "genshin",
+   "name": "The Wind's Refrain, the Flower's Name - Power Rovers",
+   "start": "2026-12-31 10:00",
+   "startZone": null,
+   "end": "2027-01-18 03:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name/Power_Rovers"
+  },
+  {
+   "id": "genshin/The Wind's Refrain, the Flower's Name/Sky Racer",
+   "game": "genshin",
+   "name": "The Wind's Refrain, the Flower's Name - Sky Racer",
+   "start": "2026-12-31 10:00",
+   "startZone": null,
+   "end": "2027-01-18 03:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name/Sky_Racer"
+  },
+  {
+   "id": "genshin/The Wind's Refrain, the Flower's Name/True Witch Hunter",
+   "game": "genshin",
+   "name": "The Wind's Refrain, the Flower's Name - True Witch Hunter",
+   "start": "2026-12-31 10:00",
+   "startZone": null,
+   "end": "2027-01-18 03:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name/True_Witch_Hunter"
   },
   {
    "id": "genshin/Battle Pass/Bequeathed Bounty",
