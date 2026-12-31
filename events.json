@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798704512309,
+ "updated": 1798715979139,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -170,6 +170,16 @@
    "end": "2027-01-16 23:59",
    "endZone": 9,
    "url": "https://www.hoyolab.com/article/47789680"
+  },
+  {
+   "id": "genshin/Heated Battle Mode/2027-01-02",
+   "game": "genshin",
+   "name": "Heated Battle Mode",
+   "start": "2027-01-02 10:00",
+   "startZone": null,
+   "end": "2027-01-18 03:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/Heated_Battle_Mode/2027-01-02"
   },
   {
    "id": "genshin/Strategic Planning: Insightful Inquiry",
