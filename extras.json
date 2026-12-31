@@ -340,5 +340,306 @@
     "end": "2027-01-17 23:59",
     "endZone": 9,
     "url": "https://teapawt.net/animatecafe_js"
+  },
+  {
+    "game": "genshin",
+    "name": "New Year's Blessings from the Land of Snow",
+    "place": "web",
+    "start": "2026-12-28 11:00",
+    "startZone": 8,
+    "end": "2027-01-04 23:59",
+    "endZone": 8,
+    "url": "https://genshin.hoyoverse.com/en/news/detail/168500"
+  },
+  {
+    "game": "genshin",
+    "name": "Hilichurls' Machine Workshop",
+    "place": "web",
+    "start": "2026-12-16 00:00",
+    "startZone": 8,
+    "end": "2027-01-24 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/events"
+  },
+  {
+    "game": "genshin",
+    "name": "Version 7.3 Share HoYoverse Top-Up Center Event Phase 1",
+    "place": "web",
+    "start": "2026-12-16 00:00",
+    "startZone": 8,
+    "end": "2027-01-04 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47808675"
+  },
+  {
+    "game": "genshin",
+    "name": "Version 7.3 Strategy Guides Contest",
+    "place": "web",
+    "start": "2026-12-16 00:00",
+    "startZone": 8,
+    "end": "2027-01-24 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/contribution/450"
+  },
+  {
+    "game": "genshin",
+    "name": "Version 7.3 Genius Column Submission Event",
+    "place": "web",
+    "start": "2026-12-18 00:00",
+    "startZone": 8,
+    "end": "2027-01-26 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47857299"
+  },
+  {
+    "game": "genshin",
+    "name": "Miliastra Wonderland Creator Contest: Where Stars Meet",
+    "place": "web",
+    "start": "2026-12-16 11:00",
+    "startZone": 8,
+    "end": "2027-01-18 11:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47801345"
+  },
+  {
+    "game": "genshin",
+    "name": "Version 7.3 Miliastra Stage Creation Guide Submission",
+    "place": "web",
+    "start": "2026-12-21 18:00",
+    "startZone": 8,
+    "end": "2027-01-24 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47895563"
+  },
+  {
+    "game": "genshin",
+    "name": "Miliastra Wonderland Inspiration Incentive Program",
+    "place": "web",
+    "start": "2026-12-16 11:00",
+    "startZone": 8,
+    "end": "2027-01-26 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47821413"
+  },
+  {
+    "game": "genshin",
+    "name": "Miliastra Wonderland Contest Season",
+    "start": "2026-12-17 10:00",
+    "startZone": null,
+    "end": "2027-01-26 03:59",
+    "endZone": null,
+    "url": "https://www.hoyolab.com/article/47800870"
+  },
+  {
+    "game": "genshin",
+    "name": "Archon Quest: The World She Loves",
+    "start": "2026-12-16 11:00",
+    "startZone": 8,
+    "end": "2027-01-26 14:59",
+    "endZone": null,
+    "url": "https://www.hoyolab.com/article/47788142"
+  },
+  {
+    "game": "genshin",
+    "name": "Team Cryo Archon (Penang & Sarawak)",
+    "place": "irl",
+    "start": "2027-01-01 10:00",
+    "startZone": 8,
+    "end": "2027-01-03 22:00",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47683514"
+  },
+  {
+    "game": "hsr",
+    "name": "Version 4.8 Strategy Guides Contest",
+    "place": "web",
+    "start": "2026-12-23 10:00",
+    "startZone": 8,
+    "end": "2027-01-31 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47972807"
+  },
+  {
+    "game": "hsr",
+    "name": "Honkai: Star Rail × Zenless Zone Zero Collaboration Discussion",
+    "place": "web",
+    "start": "2026-12-23 00:00",
+    "startZone": 8,
+    "end": "2027-01-20 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47912836"
+  },
+  {
+    "game": "hsr",
+    "name": "Apocalyptic Shadow: Militant Celestial",
+    "start": "2026-12-28 04:00",
+    "startZone": null,
+    "end": "2027-02-08 03:59",
+    "endZone": null,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "hsr",
+    "name": "Pure Fiction: Painted Mortal Realm",
+    "start": "2027-01-11 04:00",
+    "startZone": null,
+    "end": "2027-02-22 03:59",
+    "endZone": null,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "hsr",
+    "name": "Memory of Chaos: Lotus of Afterlife",
+    "start": "2027-01-25 04:00",
+    "startZone": null,
+    "end": "2027-03-08 03:59",
+    "endZone": null,
+    "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+    "game": "zzz",
+    "name": "My 2026 Zenless Zone Zero Best 4",
+    "place": "web",
+    "start": "2026-12-23 00:00",
+    "startZone": 8,
+    "end": "2027-01-09 23:59",
+    "endZone": 8,
+    "url": "https://zenless.hoyoverse.com/en-us/news/168476"
+  },
+  {
+    "game": "zzz",
+    "name": "Zenless Zone Zero × Honkai: Star Rail Special Discord Event",
+    "place": "web",
+    "start": "2026-12-23 00:00",
+    "startZone": 8,
+    "end": "2027-01-06 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47918093"
+  },
+  {
+    "game": "zzz",
+    "name": "Version 3.4 Creator Event",
+    "place": "web",
+    "start": "2026-11-20 12:00",
+    "startZone": 8,
+    "end": "2027-01-15 12:00",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47509083"
+  },
+  {
+    "game": "zzz",
+    "name": "Version 3.4 HoYoverse Top-Up Center Share Event Phase 1",
+    "place": "web",
+    "start": "2026-12-02 00:00",
+    "startZone": 8,
+    "end": "2026-12-31 23:59",
+    "endZone": 8,
+    "url": "https://www.hoyolab.com/article/47629509"
+  },
+  {
+    "game": "zzz",
+    "name": "2027 New Year Fair (GiGO & animate Japan)",
+    "place": "irl",
+    "start": "2027-01-15 00:00",
+    "startZone": 9,
+    "end": "2027-02-28 23:59",
+    "endZone": 9,
+    "url": "https://www.teapawt.net/ZZZ_JP"
+  },
+  {
+    "game": "wuwa",
+    "name": "V4.0 Discord Sign-In Event",
+    "place": "web",
+    "signIn": 7,
+    "start": "2026-12-23 00:00",
+    "startZone": 8,
+    "end": "2027-01-05 23:59",
+    "endZone": 8,
+    "url": "https://wuwa-today.vercel.app/version"
+  },
+  {
+    "game": "wuwa",
+    "name": "V4.0 Fan Creation Event",
+    "place": "web",
+    "start": "2026-12-22 00:00",
+    "startZone": -8,
+    "end": "2027-01-22 23:59",
+    "endZone": -8,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6053"
+  },
+  {
+    "game": "wuwa",
+    "name": "V4.0 Battle Rush",
+    "place": "web",
+    "start": "2026-12-22 00:00",
+    "startZone": -8,
+    "end": "2027-01-22 23:59",
+    "endZone": -8,
+    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6055"
+  },
+  {
+    "game": "wuwa",
+    "name": "V4.0 Content Creation Event",
+    "place": "web",
+    "start": "2026-12-22 10:00",
+    "startZone": 8,
+    "end": "2027-02-01 23:59",
+    "endZone": 8,
+    "url": "https://contentcreationevent.kurogames-global.com/?lang=en"
+  },
+  {
+    "game": "wuwa",
+    "name": "120 Million Downloads Thank-you Gift",
+    "start": "2026-12-11 20:20",
+    "startZone": 8,
+    "end": "2026-12-31 23:59",
+    "endZone": 8,
+    "url": "https://embedez.com/watch/6b1bf75d63c6365895f72c3d"
+  },
+  {
+    "game": "nte",
+    "name": "Pop Toys Selection",
+    "place": "web",
+    "start": "2026-12-23 11:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
+  },
+  {
+    "game": "nte",
+    "name": "V1.6 Fan Creation Event",
+    "place": "web",
+    "start": "2026-12-17 00:00",
+    "startZone": 8,
+    "end": "2027-01-24 23:59",
+    "endZone": 8,
+    "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html"
+  },
+  {
+    "game": "nte",
+    "name": "Beyond the Rails: Muted Circle",
+    "start": "2026-12-31 05:00",
+    "startZone": 8,
+    "end": "2027-01-14 04:59",
+    "endZone": 8,
+    "url": "https://www.teapawt.net/NTE_GL"
+  },
+  {
+    "game": "nte",
+    "name": "A New Year's Gift from Mint",
+    "start": "2026-12-31 00:00",
+    "startZone": 8,
+    "end": "2027-02-03 05:59",
+    "endZone": 8,
+    "url": "https://www.teapawt.net/NTE_GL"
+  },
+  {
+    "game": "nte",
+    "name": "Nitsa Outfit Popularity Event",
+    "place": "web",
+    "end": "2027-01-04 11:59",
+    "endZone": 8,
+    "url": "https://www.teapawt.net/NTE_GL"
   }
 ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798666170357,
+ "updated": 1798704512309,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -35,6 +35,39 @@
    "end": "2026-12-30 23:59",
    "endZone": 8,
    "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
+  },
+  {
+   "id": "extra/genshin/Team Cryo Archon (Penang & Sarawak)",
+   "game": "genshin",
+   "name": "Team Cryo Archon (Penang & Sarawak)",
+   "place": "irl",
+   "start": "2027-01-01 10:00",
+   "startZone": 8,
+   "end": "2027-01-03 22:00",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47683514"
+  },
+  {
+   "id": "extra/genshin/New Year's Blessings from the Land of Snow",
+   "game": "genshin",
+   "name": "New Year's Blessings from the Land of Snow",
+   "place": "web",
+   "start": "2026-12-28 11:00",
+   "startZone": 8,
+   "end": "2027-01-04 23:59",
+   "endZone": 8,
+   "url": "https://genshin.hoyoverse.com/en/news/detail/168500"
+  },
+  {
+   "id": "extra/genshin/Version 7.3 Share HoYoverse Top-Up Center Event Phase 1",
+   "game": "genshin",
+   "name": "Version 7.3 Share HoYoverse Top-Up Center Event Phase 1",
+   "place": "web",
+   "start": "2026-12-16 00:00",
+   "startZone": 8,
+   "end": "2027-01-04 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47808675"
   },
   {
    "id": "extra/genshin/V7.3 Genshin Impact Drops",
@@ -189,6 +222,50 @@
    "url": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name/True_Witch_Hunter"
   },
   {
+   "id": "extra/genshin/Miliastra Wonderland Creator Contest: Where Stars Meet",
+   "game": "genshin",
+   "name": "Miliastra Wonderland Creator Contest: Where Stars Meet",
+   "place": "web",
+   "start": "2026-12-16 11:00",
+   "startZone": 8,
+   "end": "2027-01-18 11:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47801345"
+  },
+  {
+   "id": "extra/genshin/Hilichurls' Machine Workshop",
+   "game": "genshin",
+   "name": "Hilichurls' Machine Workshop",
+   "place": "web",
+   "start": "2026-12-16 00:00",
+   "startZone": 8,
+   "end": "2027-01-24 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/events"
+  },
+  {
+   "id": "extra/genshin/Version 7.3 Miliastra Stage Creation Guide Submission",
+   "game": "genshin",
+   "name": "Version 7.3 Miliastra Stage Creation Guide Submission",
+   "place": "web",
+   "start": "2026-12-21 18:00",
+   "startZone": 8,
+   "end": "2027-01-24 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47895563"
+  },
+  {
+   "id": "extra/genshin/Version 7.3 Strategy Guides Contest",
+   "game": "genshin",
+   "name": "Version 7.3 Strategy Guides Contest",
+   "place": "web",
+   "start": "2026-12-16 00:00",
+   "startZone": 8,
+   "end": "2027-01-24 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/contribution/450"
+  },
+  {
    "id": "genshin/Battle Pass/Bequeathed Bounty",
    "game": "genshin",
    "name": "Battle Pass - Bequeathed Bounty",
@@ -229,6 +306,26 @@
    "url": "https://genshin-impact.fandom.com/wiki/To_Temper_Thyself_and_Journey_Far/2026-11-02"
   },
   {
+   "id": "extra/genshin/Miliastra Wonderland Contest Season",
+   "game": "genshin",
+   "name": "Miliastra Wonderland Contest Season",
+   "start": "2026-12-17 10:00",
+   "startZone": null,
+   "end": "2027-01-26 03:59",
+   "endZone": null,
+   "url": "https://www.hoyolab.com/article/47800870"
+  },
+  {
+   "id": "extra/genshin/Archon Quest: The World She Loves",
+   "game": "genshin",
+   "name": "Archon Quest: The World She Loves",
+   "start": "2026-12-16 11:00",
+   "startZone": 8,
+   "end": "2027-01-26 14:59",
+   "endZone": null,
+   "url": "https://www.hoyolab.com/article/47788142"
+  },
+  {
    "id": "genshin/A Game of Formation and Finesse",
    "game": "genshin",
    "name": "A Game of Formation and Finesse",
@@ -239,6 +336,36 @@
    "url": "https://genshin-impact.fandom.com/wiki/A_Game_of_Formation_and_Finesse"
   },
   {
+   "id": "genshin/Angel's Reverie/2027-01-05",
+   "game": "genshin",
+   "name": "Angel's Reverie",
+   "start": "2027-01-05 18:00",
+   "startZone": null,
+   "end": "2027-01-26 14:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/Angel's_Reverie/2027-01-05"
+  },
+  {
+   "id": "genshin/Epitome Invocation/2027-01-05",
+   "game": "genshin",
+   "name": "Epitome Invocation",
+   "start": "2027-01-05 18:00",
+   "startZone": null,
+   "end": "2027-01-26 14:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/Epitome_Invocation/2027-01-05"
+  },
+  {
+   "id": "genshin/The Northerly Wind's Song of Triumph/2027-01-05",
+   "game": "genshin",
+   "name": "The Northerly Wind's Song of Triumph",
+   "start": "2027-01-05 18:00",
+   "startZone": null,
+   "end": "2027-01-26 14:59",
+   "endZone": null,
+   "url": "https://genshin-impact.fandom.com/wiki/The_Northerly_Wind's_Song_of_Triumph/2027-01-05"
+  },
+  {
    "id": "genshin/Where Kristall Roots Run Deep",
    "game": "genshin",
    "name": "Where Kristall Roots Run Deep",
@@ -247,6 +374,28 @@
    "end": "2027-01-26 14:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/Where_Kristall_Roots_Run_Deep"
+  },
+  {
+   "id": "extra/genshin/Miliastra Wonderland Inspiration Incentive Program",
+   "game": "genshin",
+   "name": "Miliastra Wonderland Inspiration Incentive Program",
+   "place": "web",
+   "start": "2026-12-16 11:00",
+   "startZone": 8,
+   "end": "2027-01-26 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47821413"
+  },
+  {
+   "id": "extra/genshin/Version 7.3 Genius Column Submission Event",
+   "game": "genshin",
+   "name": "Version 7.3 Genius Column Submission Event",
+   "place": "web",
+   "start": "2026-12-18 00:00",
+   "startZone": 8,
+   "end": "2027-01-26 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47857299"
   },
   {
    "id": "genshin/Raiment Collection/2026-12-16",
@@ -351,6 +500,17 @@
    "url": "https://arenaden.com/countdowns/"
   },
   {
+   "id": "extra/hsr/Honkai: Star Rail × Zenless Zone Zero Collaboration Discussion",
+   "game": "hsr",
+   "name": "Honkai: Star Rail × Zenless Zone Zero Collaboration Discussion",
+   "place": "web",
+   "start": "2026-12-23 00:00",
+   "startZone": 8,
+   "end": "2027-01-20 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47912836"
+  },
+  {
    "id": "hsr/Gift of Odyssey/2026-12-23",
    "game": "hsr",
    "name": "Gift of Odyssey",
@@ -360,6 +520,17 @@
    "endZone": 8,
    "signIn": 7,
    "url": "https://honkai-star-rail.fandom.com/wiki/Gift_of_Odyssey/2026-12-23"
+  },
+  {
+   "id": "extra/hsr/Version 4.8 Strategy Guides Contest",
+   "game": "hsr",
+   "name": "Version 4.8 Strategy Guides Contest",
+   "place": "web",
+   "start": "2026-12-23 10:00",
+   "startZone": 8,
+   "end": "2027-01-31 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47972807"
   },
   {
    "id": "extra/hsr/\"En-nah\" Arcadia Symphony!",
@@ -462,6 +633,36 @@
    "url": "https://honkai-star-rail.fandom.com/wiki/The_Greatest_Glow/2026-12-23"
   },
   {
+   "id": "extra/hsr/Apocalyptic Shadow: Militant Celestial",
+   "game": "hsr",
+   "name": "Apocalyptic Shadow: Militant Celestial",
+   "start": "2026-12-28 04:00",
+   "startZone": null,
+   "end": "2027-02-08 03:59",
+   "endZone": null,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+   "id": "extra/hsr/Pure Fiction: Painted Mortal Realm",
+   "game": "hsr",
+   "name": "Pure Fiction: Painted Mortal Realm",
+   "start": "2027-01-11 04:00",
+   "startZone": null,
+   "end": "2027-02-22 03:59",
+   "endZone": null,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
+   "id": "extra/hsr/Memory of Chaos: Lotus of Afterlife",
+   "game": "hsr",
+   "name": "Memory of Chaos: Lotus of Afterlife",
+   "start": "2027-01-25 04:00",
+   "startZone": null,
+   "end": "2027-03-08 03:59",
+   "endZone": null,
+   "url": "https://hsr.hoyoverse.com/en-us/news/168353"
+  },
+  {
    "id": "hsr/Intersecting Melodies",
    "game": "hsr",
    "name": "Intersecting Melodies",
@@ -470,6 +671,15 @@
    "end": "2027-03-17 06:00",
    "endZone": 8,
    "url": "https://honkai-star-rail.fandom.com/wiki/Intersecting_Melodies"
+  },
+  {
+   "id": "extra/nte/Nitsa Outfit Popularity Event",
+   "game": "nte",
+   "name": "Nitsa Outfit Popularity Event",
+   "place": "web",
+   "end": "2027-01-04 11:59",
+   "endZone": 8,
+   "url": "https://www.teapawt.net/NTE_GL"
   },
   {
    "id": "extra/nte/Twitch Drops",
@@ -565,6 +775,16 @@
    "url": "https://collabo-cafe.com/en/events/category/neverness-to-everness/"
   },
   {
+   "id": "extra/nte/Beyond the Rails: Muted Circle",
+   "game": "nte",
+   "name": "Beyond the Rails: Muted Circle",
+   "start": "2026-12-31 05:00",
+   "startZone": 8,
+   "end": "2027-01-14 04:59",
+   "endZone": 8,
+   "url": "https://www.teapawt.net/NTE_GL"
+  },
+  {
    "id": "extra/nte/animate Gratte collab (Korea)",
    "game": "nte",
    "name": "animate Gratte collab (Korea)",
@@ -576,6 +796,17 @@
    "url": "https://teapawt.net/animatecafe_js"
   },
   {
+   "id": "extra/nte/V1.6 Fan Creation Event",
+   "game": "nte",
+   "name": "V1.6 Fan Creation Event",
+   "place": "web",
+   "start": "2026-12-17 00:00",
+   "startZone": 8,
+   "end": "2027-01-24 23:59",
+   "endZone": 8,
+   "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html"
+  },
+  {
    "id": "extra/nte/Circle Bounty",
    "game": "nte",
    "name": "Circle Bounty",
@@ -584,6 +815,16 @@
    "end": "2027-02-02 23:59",
    "endZone": 8,
    "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
+  },
+  {
+   "id": "extra/nte/A New Year's Gift from Mint",
+   "game": "nte",
+   "name": "A New Year's Gift from Mint",
+   "start": "2026-12-31 00:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://www.teapawt.net/NTE_GL"
   },
   {
    "id": "extra/nte/Anomaly Rumble",
@@ -605,6 +846,17 @@
    "end": "2027-02-03 05:59",
    "endZone": 8,
    "url": "https://game8.co/games/Neverness-to-Everness/archives/653558"
+  },
+  {
+   "id": "extra/nte/Pop Toys Selection",
+   "game": "nte",
+   "name": "Pop Toys Selection",
+   "place": "web",
+   "start": "2026-12-23 11:00",
+   "startZone": 8,
+   "end": "2027-02-03 05:59",
+   "endZone": 8,
+   "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
   },
   {
    "id": "extra/nte/Shadows of the Past",
@@ -635,6 +887,28 @@
    "end": "2027-02-03 05:59",
    "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Camp_&_Roam_Mystery_Box"
+  },
+  {
+   "id": "extra/wuwa/120 Million Downloads Thank-you Gift",
+   "game": "wuwa",
+   "name": "120 Million Downloads Thank-you Gift",
+   "start": "2026-12-11 20:20",
+   "startZone": 8,
+   "end": "2026-12-31 23:59",
+   "endZone": 8,
+   "url": "https://embedez.com/watch/6b1bf75d63c6365895f72c3d"
+  },
+  {
+   "id": "extra/wuwa/V4.0 Discord Sign-In Event",
+   "game": "wuwa",
+   "name": "V4.0 Discord Sign-In Event",
+   "place": "web",
+   "signIn": 7,
+   "start": "2026-12-23 00:00",
+   "startZone": 8,
+   "end": "2027-01-05 23:59",
+   "endZone": 8,
+   "url": "https://wuwa-today.vercel.app/version"
   },
   {
    "id": "extra/wuwa/Gangnam stage play and cafe (Seoul)",
@@ -747,6 +1021,28 @@
    "place": "web",
    "signIn": 7,
    "url": "https://wutheringwaves.wiki.gg/wiki/New_Federation_Encounters"
+  },
+  {
+   "id": "extra/wuwa/V4.0 Battle Rush",
+   "game": "wuwa",
+   "name": "V4.0 Battle Rush",
+   "place": "web",
+   "start": "2026-12-22 00:00",
+   "startZone": -8,
+   "end": "2027-01-22 23:59",
+   "endZone": -8,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6055"
+  },
+  {
+   "id": "extra/wuwa/V4.0 Fan Creation Event",
+   "game": "wuwa",
+   "name": "V4.0 Fan Creation Event",
+   "place": "web",
+   "start": "2026-12-22 00:00",
+   "startZone": -8,
+   "end": "2027-01-22 23:59",
+   "endZone": -8,
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6053"
   },
   {
    "id": "extra/wuwa/Beyond the Waves: Sierra Buffalo",
@@ -992,6 +1288,28 @@
    "url": "https://tooltip.gg/gacha-games/wuthering-waves/back-to-solaris/"
   },
   {
+   "id": "extra/wuwa/V4.0 Content Creation Event",
+   "game": "wuwa",
+   "name": "V4.0 Content Creation Event",
+   "place": "web",
+   "start": "2026-12-22 10:00",
+   "startZone": 8,
+   "end": "2027-02-01 23:59",
+   "endZone": 8,
+   "url": "https://contentcreationevent.kurogames-global.com/?lang=en"
+  },
+  {
+   "id": "extra/zzz/Version 3.4 HoYoverse Top-Up Center Share Event Phase 1",
+   "game": "zzz",
+   "name": "Version 3.4 HoYoverse Top-Up Center Share Event Phase 1",
+   "place": "web",
+   "start": "2026-12-02 00:00",
+   "startZone": 8,
+   "end": "2026-12-31 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47629509"
+  },
+  {
    "id": "zzz/Deadly Assault/2026-12-18",
    "game": "zzz",
    "name": "Deadly Assault",
@@ -1044,6 +1362,17 @@
    "url": "https://www.hoyolab.com/article/47628511"
   },
   {
+   "id": "extra/zzz/Zenless Zone Zero × Honkai: Star Rail Special Discord Event",
+   "game": "zzz",
+   "name": "Zenless Zone Zero × Honkai: Star Rail Special Discord Event",
+   "place": "web",
+   "start": "2026-12-23 00:00",
+   "startZone": 8,
+   "end": "2027-01-06 23:59",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47918093"
+  },
+  {
    "id": "zzz/Shiyu Defense/Critical Node/2026-12-25",
    "game": "zzz",
    "name": "Shiyu Defense - Critical Node",
@@ -1052,6 +1381,17 @@
    "end": "2027-01-08 03:59",
    "endZone": null,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-25"
+  },
+  {
+   "id": "extra/zzz/My 2026 Zenless Zone Zero Best 4",
+   "game": "zzz",
+   "name": "My 2026 Zenless Zone Zero Best 4",
+   "place": "web",
+   "start": "2026-12-23 00:00",
+   "startZone": 8,
+   "end": "2027-01-09 23:59",
+   "endZone": 8,
+   "url": "https://zenless.hoyoverse.com/en-us/news/168476"
   },
   {
    "id": "zzz/New Eridu City Fund/2026-12-02",
@@ -1289,6 +1629,17 @@
    "url": "https://zenless-zone-zero.fandom.com/wiki/Annihilation_Simulacrum/2026-10-21"
   },
   {
+   "id": "extra/zzz/Version 3.4 Creator Event",
+   "game": "zzz",
+   "name": "Version 3.4 Creator Event",
+   "place": "web",
+   "start": "2026-11-20 12:00",
+   "startZone": 8,
+   "end": "2027-01-15 12:00",
+   "endZone": 8,
+   "url": "https://www.hoyolab.com/article/47509083"
+  },
+  {
    "id": "zzz/Final Act's Nocturne/2027-01-01",
    "game": "zzz",
    "name": "Final Act's Nocturne",
@@ -1328,6 +1679,17 @@
    "end": "2027-02-24 05:59",
    "endZone": 8,
    "url": "https://zenless-zone-zero.fandom.com/wiki/Special_Visitor/2026-12-02"
+  },
+  {
+   "id": "extra/zzz/2027 New Year Fair (GiGO & animate Japan)",
+   "game": "zzz",
+   "name": "2027 New Year Fair (GiGO & animate Japan)",
+   "place": "irl",
+   "start": "2027-01-15 00:00",
+   "startZone": 9,
+   "end": "2027-02-28 23:59",
+   "endZone": 9,
+   "url": "https://www.teapawt.net/ZZZ_JP"
   }
  ]
 }
