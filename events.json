@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798715979139,
+ "updated": 1798752491325,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -25,17 +25,6 @@
   }
  ],
  "events": [
-  {
-   "id": "extra/genshin/Version 7.3 Discord Quest",
-   "game": "genshin",
-   "name": "Version 7.3 Discord Quest",
-   "place": "web",
-   "start": "2026-12-16 12:00",
-   "startZone": 8,
-   "end": "2026-12-30 23:59",
-   "endZone": 8,
-   "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
-  },
   {
    "id": "extra/genshin/Team Cryo Archon (Penang & Sarawak)",
    "game": "genshin",
