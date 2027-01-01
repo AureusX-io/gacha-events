@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798803052574,
+ "updated": 1798839886806,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -622,6 +622,16 @@
    "url": "https://honkai-star-rail.fandom.com/wiki/Over_the_Gilded_Tides/2027-01-13"
   },
   {
+   "id": "hsr/Starlight Exchange/2027-01-01",
+   "game": "hsr",
+   "name": "Starlight Exchange",
+   "start": "2027-01-01 04:00",
+   "startZone": null,
+   "end": "2027-02-01 03:59",
+   "endZone": null,
+   "url": "https://honkai-star-rail.fandom.com/wiki/Starlight_Exchange/2027-01-01"
+  },
+  {
    "id": "hsr/The Greatest Glow/2026-12-23",
    "game": "hsr",
    "name": "The Greatest Glow",
@@ -886,16 +896,6 @@
    "end": "2027-02-03 05:59",
    "endZone": 8,
    "url": "https://neverness-to-everness.fandom.com/wiki/Camp_&_Roam_Mystery_Box"
-  },
-  {
-   "id": "extra/wuwa/120 Million Downloads Thank-you Gift",
-   "game": "wuwa",
-   "name": "120 Million Downloads Thank-you Gift",
-   "start": "2026-12-11 20:20",
-   "startZone": 8,
-   "end": "2026-12-31 23:59",
-   "endZone": 8,
-   "url": "https://embedez.com/watch/6b1bf75d63c6365895f72c3d"
   },
   {
    "id": "extra/wuwa/V4.0 Discord Sign-In Event",
@@ -1296,17 +1296,6 @@
    "end": "2027-02-01 23:59",
    "endZone": 8,
    "url": "https://contentcreationevent.kurogames-global.com/?lang=en"
-  },
-  {
-   "id": "extra/zzz/Version 3.4 HoYoverse Top-Up Center Share Event Phase 1",
-   "game": "zzz",
-   "name": "Version 3.4 HoYoverse Top-Up Center Share Event Phase 1",
-   "place": "web",
-   "start": "2026-12-02 00:00",
-   "startZone": 8,
-   "end": "2026-12-31 23:59",
-   "endZone": 8,
-   "url": "https://www.hoyolab.com/article/47629509"
   },
   {
    "id": "zzz/Deadly Assault/2026-12-18",
