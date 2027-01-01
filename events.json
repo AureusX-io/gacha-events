@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798752491325,
+ "updated": 1798803052574,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -1557,14 +1557,14 @@
    "url": "https://zenless-zone-zero.fandom.com/wiki/Sworn_to_Noble_Courage/2027-01-01"
   },
   {
-   "id": "zzz/The Final Callback/2026-12-02",
+   "id": "zzz/The Final Callback/2027-01-01",
    "game": "zzz",
    "name": "The Final Callback",
-   "start": "2026-12-02 11:00",
-   "startZone": 8,
+   "start": "2027-01-01 12:00",
+   "startZone": null,
    "end": "2027-01-12 14:59",
    "endZone": null,
-   "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02"
+   "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2027-01-01"
   },
   {
    "id": "extra/zzz/Enigma of the Labyrinth: Auction Tycoon",
