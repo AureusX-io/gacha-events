@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798839886806,
+ "updated": 1798886316670,
  "license": "Wiki data: CC BY-SA, https://creativecommons.org/licenses/by-sa/4.0/",
  "sources": [
   {
@@ -425,16 +425,6 @@
    "end": "2027-02-16 03:59",
    "endZone": null,
    "url": "https://genshin-impact.fandom.com/wiki/Spiral_Abyss/Blessing_of_the_Abyssal_Moon/2027-01-16"
-  },
-  {
-   "id": "hsr/Starlight Exchange/2026-12-01",
-   "game": "hsr",
-   "name": "Starlight Exchange",
-   "start": "2026-12-01 04:00",
-   "startZone": null,
-   "end": "2027-01-01 03:59",
-   "endZone": null,
-   "url": "https://honkai-star-rail.fandom.com/wiki/Starlight_Exchange/2026-12-01"
   },
   {
    "id": "extra/hsr/Holiday Blessing Relay",
@@ -1296,16 +1286,6 @@
    "end": "2027-02-01 23:59",
    "endZone": 8,
    "url": "https://contentcreationevent.kurogames-global.com/?lang=en"
-  },
-  {
-   "id": "zzz/Deadly Assault/2026-12-18",
-   "game": "zzz",
-   "name": "Deadly Assault",
-   "start": "2026-12-18 04:00",
-   "startZone": null,
-   "end": "2027-01-01 03:59",
-   "endZone": null,
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-18"
   },
   {
    "id": "extra/zzz/animate Gratte collab (Taipei & Hong Kong)",
